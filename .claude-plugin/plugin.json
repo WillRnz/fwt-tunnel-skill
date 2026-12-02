@@ -1,0 +1,9 @@
+{
+  "name": "fwt",
+  "version": "0.3.0",
+  "description": "Crie sua chave de acesso, configure o FWT neste computador e abra um túnel para sua aplicação.",
+  "author": {
+    "name": "William Aniz"
+  },
+  "homepage": "https://fwt.app.br"
+}

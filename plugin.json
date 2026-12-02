@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fwt",
+  "version": "0.3.0",
+  "description": "Crie sua chave de acesso, configure o FWT neste computador e abra um túnel para sua aplicação.",
+  "author": {
+    "name": "William Aniz"
+  },
+  "homepage": "https://fwt.app.br",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "onboardingSkill": "./skills/fwt-tuneis/SKILL.md",
+      "interface": {
+        "displayName": "FWT",
+        "shortDescription": "Abra túneis com o FWT",
+        "longDescription": "Siga os passos para criar uma chave no painel FWT, salve-a neste computador e receba o endereço público da sua aplicação local.",
+        "developerName": "William Aniz",
+        "category": "Developer Tools",
+        "capabilities": ["Interactive"],
+        "logo": "./assets/fwt.png",
+        "composerIcon": "./assets/fwt.png",
+        "defaultPrompt": [
+          "Me ajude a criar minha chave de acesso FWT.",
+          "Quero configurar minha chave FWT neste computador.",
+          "Abra um túnel para minha aplicação na porta 3000."
+        ]
+      }
+    }
+  }
+}

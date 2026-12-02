@@ -4,7 +4,14 @@ O plugin inclui o cliente FWT para Windows x64, Linux x64, macOS Intel e macOS A
 
 ## Usar no Codex
 
-No terminal, a partir desta pasta do projeto, adicione a fonte local e instale o plugin.
+No terminal, adicione o catálogo do GitHub e instale o plugin.
+
+```text
+codex plugin marketplace add WillRnz/fwt-tunnel-skill
+codex plugin add fwt@fwt-tunnel-skill
+```
+
+Quem está no projeto FWT também pode usar o catálogo local a partir da pasta `fwt-codex`.
 
 ```text
 codex plugin marketplace add .
@@ -15,7 +22,14 @@ Abra uma nova conversa local no Codex e selecione **FWT**.
 
 ## Usar no Claude Code
 
-No terminal do projeto que você quer testar, abra o ZIP com o Claude Code.
+No terminal, adicione o catálogo do GitHub e instale o plugin.
+
+```text
+claude plugin marketplace add WillRnz/fwt-tunnel-skill
+claude plugin install fwt@fwt-tunnel-skill
+```
+
+Para testar em uma única sessão, abra o ZIP no terminal do projeto que você quer testar.
 
 ```text
 claude --plugin-dir "caminho/para/fwt-plugin-v0.3.0.zip"

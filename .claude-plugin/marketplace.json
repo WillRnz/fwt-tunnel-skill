@@ -1,0 +1,13 @@
+{
+  "name": "fwt-tunnel-skill",
+  "description": "Plugin FWT para abrir túneis para aplicações locais.",
+  "owner": {
+    "name": "William Aniz"
+  },
+  "plugins": [
+    {
+      "name": "fwt",
+      "source": "./"
+    }
+  ]
+}
